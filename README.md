@@ -1,14 +1,3 @@
----
-title: Legal QA VN
-colorFrom: blue
-colorTo: indigo
-sdk: gradio
-sdk_version: "5.49.1"
-python_version: "3.10"
-app_file: app.py
-pinned: false
-short_description: RAG question answering on Vietnam Labor Code 2019
----
 
 # Vietnamese Labor Law QA Assistant (RAG)
 
